@@ -1,17 +1,17 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Basmala%20Aboelhamed&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=ML%20Engineer%20%7C%20Data%20Scientist%20%7C%20Data%20Analyst&descSize=20&descAlignY=58" alt="header" width="100%"/>
+<img src="https://raw.githubusercontent.com/BasmalaAboElhamed/BasmalaAboElhamed/main/hero.svg" alt="Basmala Aboelhamed - AI Engineer, Data Scientist, Data Analyst" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=00F5FF&center=true&vCenter=true&width=760&height=60&lines=Computer+Science+Student+%40+AASTMT+%7C+GPA+3.84%2F4.0;Building+end-to-end+AI+systems+%F0%9F%A4%96;RAG+%E2%80%A2+NLP+%E2%80%A2+Computer+Vision+%E2%80%A2+Data+Analytics;Turning+raw+data+into+intelligent+products+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=00F5FF&center=true&vCenter=true&width=760&height=60&lines=Building+end-to-end+AI+systems+%F0%9F%A4%96;RAG+%E2%80%A2+NLP+%E2%80%A2+Computer+Vision+%E2%80%A2+Data+Analytics;Turning+raw+data+into+intelligent+products+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=BasmalaAboElhamed&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="views"/>
-<img src="https://img.shields.io/badge/Open%20to-ML%20%2F%20Data%20Roles-00f5a0?style=for-the-badge&logo=target&logoColor=black" alt="open to work"/>
-<img src="https://img.shields.io/badge/Based%20in-Aswan%2C%20Egypt-ff4b91?style=for-the-badge&logo=googlemaps&logoColor=white" alt="location"/>
+<img src="https://img.shields.io/badge/Open%20to-AI%20%2F%20Data%20Roles-00f5a0?style=for-the-badge&logo=target&logoColor=black" alt="open to work"/>
+
 
 <br/><br/>
 
@@ -24,25 +24,10 @@
 
 <br/>
 
----
-
-## 👩‍💻 About Me
-
-```python
-class Basmala:
-    def __init__(self):
-        self.role      = "Computer Science Student @ AASTMT (GPA 3.84 / 4.0)"
-        self.focus     = ["Machine Learning", "Deep Learning", "Data Analytics"]
-        self.builds    = ["RAG systems", "CNN models", "NLP pipelines", "Dashboards"]
-        self.community = "Mentor & Operations Team @ ICPC Community, AASTMT Aswan"
-        self.looking_for = ["ML Engineer", "Data Scientist", "Data Analyst"]
-        self.motto     = "Learn fast. Build end-to-end. Ship it. 🚀"
-```
 
 - 🎓 Final-year **Computer Science** student specializing in **Machine Learning, Deep Learning & Data Analytics**
 - 🧠 Hands-on with **Computer Vision, NLP and Retrieval-Augmented Generation (RAG)**: from raw data to deployed apps and dashboards
-- 🏆 **Top Graduate** in ITIDA & NTI Data Analytics (100% score) with certifications from **NVIDIA, ITI, ITIDA, Orange Digital Center and Huawei**
-- 🤝 Mentor and Operations Team member in the **ICPC Community**, and an **ECPC 2024/2025** qualification participant
+ qualification participant
 - 🌱 Currently deepening my work in **LLM applications, RAG evaluation and production ML**
 
 ---
@@ -159,61 +144,10 @@ class Basmala:
       <h3>👁️ Diabetic Retinopathy Detection</h3>
       <sub><b>Deep Learning • Transfer Learning</b> | Nov-Dec 2025</sub>
       <p>Multi-class CNN on <b>30,000+ fundus images</b> reaching ~80% accuracy through transfer learning and fine-tuning.</p>
-    </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛒 E-Commerce Transactions Analysis</h3>
-      <sub><b>Python • SQL • Excel</b> | Aug 2025</sub>
-      <p>Sales and customer insights from e-commerce data, delivered as interactive dashboards for strategic decisions.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🚌 AswanGo</h3>
-      <sub><b>Java • JavaFX • MySQL</b> | May 2025</sub>
-      <p>Smart public transportation system with real-time GPS bus tracking, live map, secure payments and multi-role portals.</p>
-    </td>
-  </tr>
+
 </table>
 
----
-
-## 💼 Experience & Training
-
-```text
- Nov 2025 ──► DEPI · Microsoft Machine Learning Track ─────────────── Jul 2026
- Jul 2026 ──► ITIDA & NTI · NLP Track ─────────────────────────────── Aug 2026
- Aug 2026 ──► CIB Summer Internship (Data & Cybersecurity rotation) ── Aug 2026
- Jul 2025 ──► ITIDA & NTI · Data Analytics (Top Graduate, 100%) ────── Aug 2025
- Mar 2024 ──► ICPC Community · Mentor & Operations Team ───────────── Jun 2026
-```
-
-<details>
-<summary><b>📜 Certifications (click to expand)</b></summary>
-<br/>
-
-| Certification | Issuer | Date |
-|---|---|---|
-| Big Data HCIA | NTI / Huawei Egyptian Talent Academy | Sep 2026 |
-| GenAI Training Program | Orange Digital Center | Jun - Jul 2026 |
-| Introduction to Deep Learning (64h, **97.5%**) | Orange Digital Center | Nov - Dec 2025 |
-| Data Analytics Excellence Certificate (**Top Graduate**) | ITIDA & NTI | Sep 2025 |
-| Getting Started with Deep Learning | NVIDIA | Aug 2025 |
-| Data Science Training Program (60h) | ITI | Aug 2025 |
-| Data Analytics Summer Training (120h, **100%**) | ITIDA | Jul - Aug 2025 |
-| Build With AI Workshop | GDG On Campus AASTMT Aswan | Jul 2025 |
-| Artificial Intelligence & HCIA (80h, 86%) | NTI / Huawei ETA | Jan - Feb 2025 |
-| Introduction to Android Mobile Development | Meta (Coursera) | Aug - Sep 2024 |
-
-</details>
-
----
-
-## 🎓 Education
-
-**Arab Academy for Science, Technology and Maritime Transport (AASTMT)**
-B.Sc. in Computing and Information Systems, Computer Science | Expected **June 2027** | GPA **3.84 / 4.0**
-
----
 
 ## 📊 GitHub Stats
 
@@ -250,7 +184,7 @@ B.Sc. in Computing and Information Systems, Computer Science | Expected **June 2
 
 <div align="center">
 
-**Open to ML Engineer, Data Scientist and Data Analyst opportunities.**
+**Open to AI Engineer, Data Scientist and Data Analyst opportunities.**
 Let's build something intelligent together 🚀
 
 <a href="mailto:basmalaaboelhamed@gmail.com"><img src="https://img.shields.io/badge/Say%20Hello-basmalaaboelhamed%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
